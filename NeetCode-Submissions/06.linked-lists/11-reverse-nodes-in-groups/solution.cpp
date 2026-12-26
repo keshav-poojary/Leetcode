@@ -52,6 +52,11 @@ public:
 
         if (fwd != NULL)
         {
+
+            // - prev becomes the new head.
+            // Original head becomes the new tail.
+            // frwd is where the next group starts.
+            // Connect the old head to the recursively reversed remaining list.
             head->next = reverseKGroup(fwd, k);
         }
 
