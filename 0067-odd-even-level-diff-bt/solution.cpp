@@ -13,7 +13,7 @@ public:
     /*You are required to complete this function*/
     int getLevelDiff(Node *root)
     {
-        // Your code here
+
         int oddSum = 0;
         int evenSum = 0;
 
