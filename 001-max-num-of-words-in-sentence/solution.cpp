@@ -18,5 +18,5 @@ public:
     }
 };
 
-// Time Complexity: O(n*m) where n is the number of sentences and m is the average length of each sentence.
+// Time Complexity: O(n*m) where n iss the number of sentences and m is the average length of each sentence.
 // Space Complexity: O(1) as we are using only a constant amount of extra space
